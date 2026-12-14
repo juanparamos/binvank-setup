@@ -244,9 +244,8 @@ Philippe Grosjean: coo@binvank.com. Coordina Broker y pagó la cuenta de Go High
 <div><span>Remitentes</span><span>marketing@binvank.io · coo@binvank.com</span></div>
 </div>
 <div class="card"><b>Archivos</b>
-<p class="path">Entregables: Mat web\\Binvank\\Setup entrega\\ (páginas, automatizaciones, medición y contenido, informes, guías de GHL, checklist, legal).</p>
-<p class="path">Scripts de publicación y pruebas: Archivos\\01 Clientes MAT\\Binvank\\publicacion\\ (LEEME.md, lead.php, armar.py, e2e.py).</p>
-<p class="path">Los tokens de las integraciones de GHL están solo en el PC de JP. No van por correo ni Slack.</p></div>
+<p>Todo está en el repositorio privado <b>github.com/juanparamos/binvank-setup</b>: páginas, versión para subir, automatizaciones, medición, contenido, informes, guías de GHL y scripts de publicación. Empiecen por el README.</p>
+<p class="path">Los tokens de GHL, la configuración de lead.php y las claves de la vista previa no están en el repositorio. Los tokens se generan de nuevo en cada subcuenta (Settings › Private Integrations).</p></div>
 <div class="card"><b>Hilos de Gmail (cuenta de JP)</b>
 <ul class="r">
 <li>«Binvank Wallet | Usuarios y tareas de Go High Level»: usuarios, sesión, cuenta madre</li>
