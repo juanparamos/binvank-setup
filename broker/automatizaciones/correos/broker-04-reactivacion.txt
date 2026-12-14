@@ -1,0 +1,37 @@
+¿QUÉ TE FALTA PARA DECIDIR?
+
+Hola {{contact.first_name}}:
+
+Hace unas semanas nos dejaste tus datos. Si todavía estás comparando, responde a este correo con un número:
+
+1. Quiero saber más sobre la regulación
+2. Tengo una duda de costos
+3. Tengo una duda de retiros
+4. Necesito ayuda para abrir mi cuenta
+
+Te contesta una persona del equipo, en español.
+
+Si ya lo tienes claro, puedes abrir tu cuenta aquí:
+
+Operar CFD conlleva un alto nivel de riesgo. Puedes perder más del capital invertido. No prometemos ganancias.
+
+Abrir cuenta:
+https://my.binvank.com/es/auth/landing?utm_source=crm&utm_medium=email&utm_campaign=broker_latam_reactivacion_todos_202612&utm_content=b4_reactivacion
+
+Si no es el momento, no tienes que hacer nada. Este es el último correo de esta serie.
+
+Equipo de BINVANK Broker
+
+----------------------------------------
+
+BINVANK (MAURITIUS) LTD. Broker regulado por la FSC de Mauricio. Licencia GB26206273.
+
+Advertencia de riesgo. Operar con productos derivados apalancados como divisas (Forex), Contratos por Diferencia (CFDs) u otros productos financieros derivados conlleva un alto nivel de riesgo para su capital. Todos estos productos, al ser derivados apalancados, pueden no ser adecuados para todos los inversores. El efecto del apalancamiento es que tanto las ganancias como las pérdidas se magnifican. Los precios de los productos derivados apalancados pueden moverse en su contra con gran rapidez, usted puede perder más del capital invertido y puede verse obligado a realizar pagos adicionales. Antes de decidir invertir en cualquier producto financiero, debe considerar cuidadosamente sus objetivos de inversión, su conocimiento y experiencia en trading y su capacidad económica. Solo debe operar en Forex y CFDs si cuenta con conocimiento y experiencia suficientes sobre la naturaleza riesgosa de estos productos y los riesgos que implica operarlos, y si utiliza dinero que puede permitirse perder. Si tiene cualquier duda, debe buscar asesoramiento financiero profesional independiente.
+
+Esta comunicación no se dirige a residentes en España ni en el resto de la Unión Europea, Estados Unidos, Canadá, Reino Unido, Cuba o Venezuela. Jurisdicciones restringidas: https://binvank.com/es/legal/restricted-jurisdictions.
+
+Recibes este correo porque dejaste tus datos a BINVANK Broker. Política de privacidad: https://binvank.com/es/legal/privacy-policy.
+
+{{location.full_address}}
+
+¿No quieres recibir más correos? {{email.unsubscribe_link}}

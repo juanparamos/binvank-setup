@@ -1,0 +1,4 @@
+.claves
+*conf*.php
+__pycache__/
+*.htpasswd

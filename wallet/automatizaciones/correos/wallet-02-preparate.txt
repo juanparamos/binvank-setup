@@ -1,0 +1,38 @@
+LLEGA CON TODO LISTO
+
+Hola {{contact.first_name}}:
+
+Cuando BINVANK Wallet esté disponible, esto es lo que necesitarás.
+
+Documentos
+Ser mayor de 18 años, verificar tu correo y teléfono, presentar un documento de identidad oficial vigente (DNI, NIE o pasaporte) a través de Sumsub y completar la declaración de fuente de fondos.
+
+Residencia
+Estará disponible para residentes en España y el Espacio Económico Europeo (EEE) mayores de 18 años.
+
+Recarga
+Por transferencia SEPA, con stablecoins compatibles o con proveedores que convierten entre euros y activos digitales. Una stablecoin es un activo digital cuyo valor sigue a una moneda.
+
+Costes
+El margen por cambio de divisa es del 0,05 % (5 puntos básicos). En operaciones internacionales o multidivisa aplican además tasas de red. Consulta los costes y condiciones aplicables antes de confirmar.
+
+La tarjeta Visa virtual llegará próximamente.
+
+Resolver mis dudas:
+https://DOMINIO-PENDIENTE/wallet/wallet.html?utm_source=crm&utm_medium=email&utm_campaign=wallet_eee_listaespera_todos_202612&utm_content=w2_preparate
+
+¿Te falta algún documento? Responde a este correo y lo vemos.
+
+Equipo de BINVANK Wallet
+
+----------------------------------------
+
+BINVANK Wallet España, S.L. (NIF B24795155) proporciona exclusivamente la interfaz tecnológica de autocustodia y no es una entidad de crédito ni una entidad de dinero electrónico. La tarjeta Visa es emitida por UAB Monavate, entidad autorizada por el Banco de Lituania, con infraestructura tecnológica de Gnosis Pay Co Ltd. El uso del servicio está sujeto a la aceptación expresa de los GP Service Terms, criterios de elegibilidad KYC/AML y condiciones del titular de la tarjeta.
+
+La inversión en criptoactivos no está regulada, puede no ser adecuada para inversores minoristas y perderse la totalidad del importe invertido. Es importante leer y comprender los riesgos de esta inversión, que se explican detalladamente en binvank.io/riesgos.
+
+Recibes este correo porque te apuntaste a la lista de espera de BINVANK Wallet. Política de privacidad: https://binvank.io/privacy.
+
+BINVANK Wallet España, S.L. Avenida de la Hispanidad 6, 28042 Madrid, España.
+
+¿No quieres recibir más correos? {{email.unsubscribe_link}}

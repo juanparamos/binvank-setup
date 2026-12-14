@@ -1,0 +1,30 @@
+YA ESTÁS EN LA LISTA DE ESPERA
+
+Hola {{contact.first_name}}:
+
+Recibimos tu registro en la lista de espera de BINVANK Wallet.
+
+Qué sigue
+Te escribiremos a este correo cuando esté disponible. No tienes que hacer nada más.
+
+La tarjeta Visa virtual
+Llegará próximamente. Todavía no se puede solicitar.
+
+Cuida tu acceso
+Ningún miembro del equipo te pedirá tu frase de recuperación.
+
+Si tienes una duda sobre tu registro, responde a este correo. Si no fuiste tú, puedes darte de baja abajo.
+
+Equipo de BINVANK Wallet
+
+----------------------------------------
+
+BINVANK Wallet España, S.L. (NIF B24795155) proporciona exclusivamente la interfaz tecnológica de autocustodia y no es una entidad de crédito ni una entidad de dinero electrónico. La tarjeta Visa es emitida por UAB Monavate, entidad autorizada por el Banco de Lituania, con infraestructura tecnológica de Gnosis Pay Co Ltd. El uso del servicio está sujeto a la aceptación expresa de los GP Service Terms, criterios de elegibilidad KYC/AML y condiciones del titular de la tarjeta.
+
+La inversión en criptoactivos no está regulada, puede no ser adecuada para inversores minoristas y perderse la totalidad del importe invertido. Es importante leer y comprender los riesgos de esta inversión, que se explican detalladamente en binvank.io/riesgos.
+
+Recibes este correo porque te apuntaste a la lista de espera de BINVANK Wallet. Política de privacidad: https://binvank.io/privacy.
+
+BINVANK Wallet España, S.L. Avenida de la Hispanidad 6, 28042 Madrid, España.
+
+¿No quieres recibir más correos? {{email.unsubscribe_link}}
